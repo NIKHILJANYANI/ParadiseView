@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Paradise View</string>
+    <string name="app_tagline">Paradise View</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="sign_up">Sign up</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="phone_hint">Phone number</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="register_now">Register now</string>
+    <string name="or">OR</string>
+    <string name="continue_with_apple">Continue with apple</string>
+    <string name="continue_with_google">Continue with google</string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="dont_have_account">Don\'t have an account? </string>
+
+    <!-- Home -->
+    <string name="search_hotel_hint">Search for our nearby hotel...</string>
+    <string name="hero_title">A Hotel for every moment, rich in emotion.</string>
+    <string name="book_now">Book now</string>
+    <string name="choose_hotel">Choose a Hotel</string>
+    <string name="view_all">view all</string>
+    <string name="location_mumbai">Mumbai</string>
+
+    <!-- Categories -->
+    <string name="cat_royal">The Royal</string>
+    <string name="cat_standard">Standard</string>
+    <string name="cat_executive">Executive</string>
+    <string name="cat_kings">King\'s suite</string>
+    <string name="cat_deluxe">Deluxe suite</string>
+
+    <!-- Rooms -->
+    <string name="search_room_hint">Search for a room</string>
+    <string name="available">Available</string>
+    <string name="room_specifications">Room Specifications</string>
+    <string name="book_room">Book room</string>
+    <string name="room_description">The elegant luxury bedrooms in this gallery showcase custom interior designs &amp; decorating ideas. View pictures and find your perfect luxury bedroom design.</string>
+
+    <!-- Bookings -->
+    <string name="pay_now">Pay Now</string>
+    <string name="payment">Payment</string>
+    <string name="debit_credit_card">Debit / Credit Card</string>
+    <string name="upi">UPI</string>
+    <string name="card_number_hint">XXXX-XXXX-XXXX-XXXX</string>
+    <string name="cvv_hint">CVV</string>
+    <string name="valid_thru_hint">mm/yyyy</string>
+    <string name="full_name_card_hint">Full Name</string>
+    <string name="save_details">Save details for future</string>
+
+    <!-- Account -->
+    <string name="account">Account</string>
+    <string name="security">Security</string>
+    <string name="download_booking_details">Download Booking details</string>
+    <string name="manage_account">Manage your account</string>
+    <string name="manage_security">Confirm two factor authentication</string>
+    <string name="manage_bookings">manage all your bookings</string>
+    <string name="logout">Logout</string>
+
+    <!-- Past Bookings -->
+    <string name="select_bookings_download">Select Your Bookings to download</string>
+    <string name="scan_qr">Scan the QR to download the pdf</string>
+    <string name="download_pdf">Download PDF</string>
+
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_booking">Booking</string>
+    <string name="nav_rooms">Rooms</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Amenities -->
+    <string name="amenity_tv">42" Television</string>
+    <string name="amenity_bath">Bath tube</string>
+    <string name="amenity_wifi">Free breakfast</string>
+    <string name="amenity_wall">326 double wall</string>
+</resources>

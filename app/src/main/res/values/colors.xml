@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="colorPrimary">#7D6B4A</color>
+    <color name="colorPrimaryDark">#5C4E34</color>
+    <color name="colorPrimaryLight">#A08B63</color>
+    <color name="colorSplash">#7A6840</color>
+
+    <!-- Backgrounds -->
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorSurface">#F8F8F8</color>
+    <color name="colorSurfaceCard">#FFFFFF</color>
+    <color name="colorInputBg">#F5F5F5</color>
+
+    <!-- Text Colors -->
+    <color name="colorTextPrimary">#1A1A1A</color>
+    <color name="colorTextSecondary">#888888</color>
+    <color name="colorTextHint">#BBBBBB</color>
+    <color name="colorTextOnPrimary">#FFFFFF</color>
+
+    <!-- Accent Colors -->
+    <color name="colorStar">#FFB800</color>
+    <color name="colorLogout">#E74C3C</color>
+    <color name="colorForgotPassword">#D9534F</color>
+    <color name="colorAvailable">#27AE60</color>
+    <color name="colorHeart">#E74C3C</color>
+    <color name="colorHeartOutline">#FFFFFF</color>
+    <color name="colorDivider">#EEEEEE</color>
+    <color name="colorBorder">#E0E0E0</color>
+
+    <!-- Bottom Navigation -->
+    <color name="colorNavActive">#7D6B4A</color>
+    <color name="colorNavInactive">#AAAAAA</color>
+
+    <!-- Chip -->
+    <color name="colorChipSelected">#7D6B4A</color>
+    <color name="colorChipUnselected">#F0EDE8</color>
+    <color name="colorChipTextSelected">#FFFFFF</color>
+    <color name="colorChipTextUnselected">#7D6B4A</color>
+
+    <!-- Card Overlay -->
+    <color name="colorOverlay">#80000000</color>
+    <color name="colorOverlayLight">#40000000</color>
+
+    <!-- Payment -->
+    <color name="colorCardBlue">#2B6CB0</color>
+    <color name="colorUpiGreen">#27AE60</color>
+</resources>

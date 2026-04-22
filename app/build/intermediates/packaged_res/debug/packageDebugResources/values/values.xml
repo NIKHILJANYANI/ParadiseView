@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="colorAvailable">#27AE60</color>
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorBorder">#E0E0E0</color>
+    <color name="colorCardBlue">#2B6CB0</color>
+    <color name="colorChipSelected">#7D6B4A</color>
+    <color name="colorChipTextSelected">#FFFFFF</color>
+    <color name="colorChipTextUnselected">#7D6B4A</color>
+    <color name="colorChipUnselected">#F0EDE8</color>
+    <color name="colorDivider">#EEEEEE</color>
+    <color name="colorForgotPassword">#D9534F</color>
+    <color name="colorHeart">#E74C3C</color>
+    <color name="colorHeartOutline">#FFFFFF</color>
+    <color name="colorInputBg">#F5F5F5</color>
+    <color name="colorLogout">#E74C3C</color>
+    <color name="colorNavActive">#7D6B4A</color>
+    <color name="colorNavInactive">#AAAAAA</color>
+    <color name="colorOverlay">#80000000</color>
+    <color name="colorOverlayLight">#40000000</color>
+    <color name="colorPrimary">#7D6B4A</color>
+    <color name="colorPrimaryDark">#5C4E34</color>
+    <color name="colorPrimaryLight">#A08B63</color>
+    <color name="colorSplash">#7A6840</color>
+    <color name="colorStar">#FFB800</color>
+    <color name="colorSurface">#F8F8F8</color>
+    <color name="colorSurfaceCard">#FFFFFF</color>
+    <color name="colorTextHint">#BBBBBB</color>
+    <color name="colorTextOnPrimary">#FFFFFF</color>
+    <color name="colorTextPrimary">#1A1A1A</color>
+    <color name="colorTextSecondary">#888888</color>
+    <color name="colorUpiGreen">#27AE60</color>
+    <dimen name="amenity_icon_size">48dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_hotel_height">200dp</dimen>
+    <dimen name="chip_height">36dp</dimen>
+    <dimen name="corner_lg">20dp</dimen>
+    <dimen name="corner_md">12dp</dimen>
+    <dimen name="corner_sm">8dp</dimen>
+    <dimen name="corner_xl">28dp</dimen>
+    <dimen name="hero_banner_height">210dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_sm">20dp</dimen>
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="logo_size">80dp</dimen>
+    <dimen name="profile_avatar_size">90dp</dimen>
+    <dimen name="room_detail_image_height">320dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="text_lg">16sp</dimen>
+    <dimen name="text_md">14sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_title">28sp</dimen>
+    <dimen name="text_xl">18sp</dimen>
+    <dimen name="text_xs">10sp</dimen>
+    <dimen name="text_xxl">22sp</dimen>
+    <string name="account">Account</string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="amenity_bath">Bath tube</string>
+    <string name="amenity_tv">42" Television</string>
+    <string name="amenity_wall">326 double wall</string>
+    <string name="amenity_wifi">Free breakfast</string>
+    <string name="app_name">Paradise View</string>
+    <string name="app_tagline">Paradise View</string>
+    <string name="available">Available</string>
+    <string name="book_now">Book now</string>
+    <string name="book_room">Book room</string>
+    <string name="card_number_hint">XXXX-XXXX-XXXX-XXXX</string>
+    <string name="cat_deluxe">Deluxe suite</string>
+    <string name="cat_executive">Executive</string>
+    <string name="cat_kings">King\'s suite</string>
+    <string name="cat_royal">The Royal</string>
+    <string name="cat_standard">Standard</string>
+    <string name="choose_hotel">Choose a Hotel</string>
+    <string name="continue_with_apple">Continue with apple</string>
+    <string name="continue_with_google">Continue with google</string>
+    <string name="cvv_hint">CVV</string>
+    <string name="debit_credit_card">Debit / Credit Card</string>
+    <string name="dont_have_account">Don\'t have an account? </string>
+    <string name="download_booking_details">Download Booking details</string>
+    <string name="download_pdf">Download PDF</string>
+    <string name="email_hint">Email</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="full_name_card_hint">Full Name</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="hero_title">A Hotel for every moment, rich in emotion.</string>
+    <string name="location_mumbai">Mumbai</string>
+    <string name="login">Login</string>
+    <string name="logout">Logout</string>
+    <string name="manage_account">Manage your account</string>
+    <string name="manage_bookings">manage all your bookings</string>
+    <string name="manage_security">Confirm two factor authentication</string>
+    <string name="nav_booking">Booking</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_rooms">Rooms</string>
+    <string name="or">OR</string>
+    <string name="password_hint">Password</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="payment">Payment</string>
+    <string name="phone_hint">Phone number</string>
+    <string name="register_now">Register now</string>
+    <string name="room_description">The elegant luxury bedrooms in this gallery showcase custom interior designs &amp; decorating ideas. View pictures and find your perfect luxury bedroom design.</string>
+    <string name="room_specifications">Room Specifications</string>
+    <string name="save_details">Save details for future</string>
+    <string name="scan_qr">Scan the QR to download the pdf</string>
+    <string name="search_hotel_hint">Search for our nearby hotel...</string>
+    <string name="search_room_hint">Search for a room</string>
+    <string name="security">Security</string>
+    <string name="select_bookings_download">Select Your Bookings to download</string>
+    <string name="sign_up">Sign up</string>
+    <string name="upi">UPI</string>
+    <string name="valid_thru_hint">mm/yyyy</string>
+    <string name="view_all">view all</string>
+    <style name="ParadiseView.BottomSheet" parent="Widget.MaterialComponents.BottomSheet">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.ParadiseView.BottomSheet</item>
+    </style>
+    <style name="ShapeAppearance.ParadiseView.BottomSheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopRight">24dp</item>
+        <item name="cornerSizeTopLeft">24dp</item>
+    </style>
+    <style name="Theme.ParadiseView" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorPrimary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/colorBackground</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">true</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="Theme.ParadiseView.BottomSheet" parent="Theme.MaterialComponents.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/ParadiseView.BottomSheet</item>
+    </style>
+    <style name="Theme.ParadiseView.Splash" parent="Theme.ParadiseView">
+        <item name="android:windowBackground">@color/colorSplash</item>
+        <item name="android:statusBarColor">@color/colorSplash</item>
+        <item name="android:navigationBarColor">@color/colorSplash</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">false</item>
+        <item name="android:windowLightNavigationBar" ns1:targetApi="o_mr1">false</item>
+    </style>
+    <style name="Widget.ParadiseView.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorTextOnPrimary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Widget.ParadiseView.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="android:textColor">@color/colorPrimary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    <style name="Widget.ParadiseView.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/colorSurfaceCard</item>
+    </style>
+    <style name="Widget.ParadiseView.Chip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="android:textColor">@color/colorChipTextUnselected</item>
+        <item name="chipBackgroundColor">@color/colorChipUnselected</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="chipStrokeWidth">0dp</item>
+    </style>
+    <style name="Widget.ParadiseView.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/colorBorder</item>
+        <item name="boxBackgroundColor">@color/colorInputBg</item>
+        <item name="hintTextColor">@color/colorTextHint</item>
+        <item name="android:textColorHint">@color/colorTextHint</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+    </style>
+</resources>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardHotel"
+    android:layout_width="match_parent"
+    android:layout_height="210dp"
+    android:layout_margin="4dp"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="4dp">
+
+    <ImageView
+        android:id="@+id/imgHotel"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/img_room_royal" />
+
+    <!-- Gradient overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_hotel_card_gradient" />
+
+    <!-- Heart icon -->
+    <ImageView
+        android:id="@+id/ivHeart"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_heart_filled"
+        android:layout_gravity="top|end"
+        android:layout_margin="10dp"
+        android:padding="4dp"
+        android:background="#60000000"
+        android:visibility="gone" />
+
+    <!-- Bottom info overlay -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="bottom"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvHotelName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="The Royal Hotel"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:fontFamily="sans-serif-medium"
+            android:maxLines="1" />
+
+        <!-- Star rating -->
+        <LinearLayout
+            android:id="@+id/ratingBarHotel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="2dp"
+            android:layout_marginBottom="4dp">
+
+            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_star" />
+            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_star" />
+            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_star" />
+            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_star" />
+            <ImageView android:layout_width="12dp" android:layout_height="12dp" android:src="@drawable/ic_star" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvPrice"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="₹ 19,000"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif-medium" />
+
+            <TextView
+                android:id="@+id/tvAvailability"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Available"
+                android:textColor="@color/colorAvailable"
+                android:textSize="10sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

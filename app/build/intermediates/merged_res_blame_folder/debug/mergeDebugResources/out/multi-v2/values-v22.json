@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.paradiseview.hotel.app-mergeDebugResources-52:/values-v22/values-v22.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\NIKHIL\\.gradle\\caches\\8.9\\transforms\\b2c6c62389e43c8a66f084cda125a999\\transformed\\appcompat-1.6.1\\res\\values-v22\\values-v22.xml",
+                    "from": {
+                        "startLines": "2,3,4,9",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,130,217,487",
+                        "endLines": "2,3,8,13",
+                        "endColumns": "74,86,12,12",
+                        "endOffsets": "125,212,482,764"
+                    }
+                }
+            ]
+        }
+    ]
+}

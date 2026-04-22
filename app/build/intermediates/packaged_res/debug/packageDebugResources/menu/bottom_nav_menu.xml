@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/bookingsFragment"
+        android:icon="@drawable/ic_booking"
+        android:title="@string/nav_booking" />
+    <item
+        android:id="@+id/roomsFragment"
+        android:icon="@drawable/ic_rooms"
+        android:title="@string/nav_rooms" />
+    <item
+        android:id="@+id/accountFragment"
+        android:icon="@drawable/ic_account"
+        android:title="@string/nav_profile" />
+</menu>
